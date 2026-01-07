@@ -5,8 +5,9 @@ const App = () => {
   const [city, setCity] = useState("Nairobi");
   const [loading, setLoading] = useState(false);
   const [weatherData, setWeatherData] = useState(null);
+   const API_KEY = 'd6fdfd0d85b8db68f7e0c362e5d1c152';
 
-  const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=d6fdfd0d85b8db68f7e0c362e5d1c152`;
+  const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${API_KEY}`;
 
   const fetchData = async () => {
     setLoading(true);
