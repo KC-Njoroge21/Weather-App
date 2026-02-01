@@ -35,7 +35,8 @@ const App = () => {
     e.preventDefault();
 
     if (!city) {
-      // handle alert
+      
+    return;
       
     } else {
       fetchData();

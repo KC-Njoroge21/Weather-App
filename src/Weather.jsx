@@ -6,8 +6,8 @@ import { MdWindPower } from "react-icons/md";
 const Weather = (props) => {
   const { name, timezone, weather, main, sys, wind } = props.weatherData;
   return (
-    <section className="w-full">
-      <div className=" w-[60%] mx-auto shadow-lg p-8 flex flex-col gap-5 ">
+    <section className="w-full flex justify-center">
+      <div className=" w-[60%] min-w-75 shadow-lg p-8 flex flex-col gap-5 ">
         <div>
           <h1 className="text-3xl font-semibold text-center">
             {name}, {sys.country}
